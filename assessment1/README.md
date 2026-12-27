@@ -10,4 +10,4 @@ A one-page profile made with only HTML and CSS.
 ![Box model](box-model.png)
 
 ## Reflection
-When I type a URL, the browser asks DNS for the IP address of that website. It then connects to the server at that address, using a secure connection for HTTPS. The browser sends an HTTP request, and the server replies with the HTML file. While reading the HTML, the browser also requests the CSS and images it needs. Finally, it builds the page structure, applies the styles and draws the page on my screen.
+When we enter any url, It requests the required data from the server. When the request is approved by the server our browser fetches the data from server. When the data reaches our local system it gets shown on the screen.
