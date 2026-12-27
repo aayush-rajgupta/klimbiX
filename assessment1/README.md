@@ -3,8 +3,8 @@
 A one-page profile made with only HTML and CSS.
 
 ## Finished page
-![Finished page1](screenshot1.png)
-![Finished page2](screenshot2.png)
+![Finished page1](Screenshot1.png)
+![Finished page2](Screenshot2.png)
 
 ## Box model in DevTools
 ![Box model](box-model.png)
