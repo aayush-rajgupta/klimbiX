@@ -10,4 +10,4 @@ A one-page profile made with only HTML and CSS.
 ![Box model](box-model.png)
 
 ## Reflection
-When we enter any url, It requests the required data from the server. When the request is approved by the server our browser fetches the data from server. When the data reaches our local system it gets shown on the screen.
+When we enter any url, It requests the required data from the server. When the request is approved by the server our browser fetches the data from server. When the server sends HTML, the browser also fetches CSS and images, and then it draws the page.
